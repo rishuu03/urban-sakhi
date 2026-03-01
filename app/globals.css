@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-primary: #C5A059;
+  --color-background-light: #FCFAF7;
+  --color-background-dark: #1A1612;
+  --color-accent-gold: #D4AF37;
+  --color-soft-tan: #F3EFE6;
+  --font-display: var(--font-playfair), serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background-light text-stone-800 font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
